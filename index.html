@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชินจัง ควิซ - ทดสอบความเป็นแฟนพันธุ์แท้!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- หน้าแรก -->
+        <div id="start-screen" class="screen active">
+            <img src="pp/04_0-1024x576.jpg" alt="Shinchan" class="hero-img">
+            <h1>ควิซ ชินจังจอมแก่น!</h1>
+            <p>คุณรู้จักชินจังดีแค่ไหน? มาทดสอบกันเลย!</p>
+            <button id="start-btn" class="main-btn">เริ่มเล่นเลย!</button>
+        </div>
+
+        <!-- หน้าคำถาม -->
+        <div id="quiz-screen" class="screen">
+            <div class="header">
+                <div class="progress-bar">
+                    <div id="progress" class="progress-fill"></div>
+                </div>
+                <div class="score-display">คะแนน: <span id="current-score">0</span></div>
+            </div>
+            
+            <div class="question-container">
+    <!-- รูปคำถาม -->
+    <img id="question-image" class="question-img" alt="question image">
+    <h2 id="question-text">คำถามจะปรากฏที่นี่</h2>
+    <div id="options-container" class="options-grid"></div>
+</div>
+        </div>
+
+        <!-- หน้าสรุปผล -->
+        <div id="result-screen" class="screen">
+            <h2>เก่งมาก</h2>
+            <img src="pp/10.jpeg" alt="Shiro" class="result-img">
+            <div class="final-score-box">
+                <p>คะแนนของคุณคือ</p>
+                <div id="final-score">0/10</div>
+            </div>
+            <p id="rank-text">คุณคือแฟนพันธุ์แท้ระดับ...</p>
+            <button id="restart-btn" class="main-btn">เล่นอีกครั้ง</button>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
